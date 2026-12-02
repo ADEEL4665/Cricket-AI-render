@@ -1,0 +1,14 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.5.1+cpu
+torchvision==0.20.1+cpu
+ultralytics
+scikit-learn
+joblib
+numpy
+pillow
+opencv-python-headless
+gradio
+fastapi
+uvicorn
+python-multipart
+pydantic
